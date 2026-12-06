@@ -1,0 +1,1 @@
+Extraire le ZIP. Ouvrir JeuDeVie.code-workspace dans VS Code. Installer C/C++ (Microsoft). F5 pour compiler et lancer. Ctrl+Shift+B pour compiler. Prerequis : SFML 2.6.2 dans C:/SFML-2.6.2, GCC et GDB UCRT64 dans C:/msys64/ucrt64/bin. SFML doit etre compatible avec GCC.
